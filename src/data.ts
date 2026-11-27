@@ -386,7 +386,7 @@ export const PROJECTS_IMAGES: ProjectImageItem[] = [
   },
   {
     id: "res-dsa-06",
-    src: "/images/1XPMjgJV5cm01cNRibpYxvZbUmkUY6NV4.jpg",
+    src: "/images/dhs-house-cover.jpg",
     alt: "DHS House",
     category: "Residential",
     description: "DHS House is a modern residential interior designed with clean lines, premium materials, and warm lighting to create a sophisticated and welcoming home environment.",
