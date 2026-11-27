@@ -163,7 +163,7 @@ export const PROJECTS_IMAGES: ProjectImageItem[] = [
   },
   {
     id: "res-dsa-03",
-    src: "/images/1T8U7brn4ddyC2AvlBXLJe_Q6lR9r8gEB.jpg",
+    src: "/images/serene-sanctuary-cover.jpg",
     alt: "Serene Sanctuary",
     category: "Residential",
     description: "Serene Sanctuary is an elegant luxury residential interior showcasing magnificent spatial design, sophisticated bespoke fittings, warm lighting, and a modern minimal layout that provides the ultimate cozy and premium comfort.",
