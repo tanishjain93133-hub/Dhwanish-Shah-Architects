@@ -21,25 +21,28 @@ export default function Footer() {
             href="https://www.instagram.com/dhwanish_shah_architects/"
             target="_blank"
             rel="noreferrer"
-            className="w-10 h-10 rounded-full border border-zinc-800 flex items-center justify-center text-zinc-400 hover:text-blue-500 hover:border-blue-500 transition-all duration-300"
+            className="w-10 h-10 rounded-full border flex items-center justify-center transition-all duration-300 hover:scale-110"
+            style={{ color: '#E1306C', borderColor: 'rgba(225,48,108,0.5)' }}
           >
-            <Instagram className="w-4 h-4" />
+            <Instagram className="w-4 h-4" color="#E1306C" />
           </a>
           <a
             href="https://www.facebook.com/dsa.architects.and.interiors"
             target="_blank"
             rel="noreferrer"
-            className="w-10 h-10 rounded-full border border-zinc-800 flex items-center justify-center text-zinc-400 hover:text-blue-500 hover:border-blue-500 transition-all duration-300"
+            className="w-10 h-10 rounded-full border flex items-center justify-center transition-all duration-300 hover:scale-110"
+            style={{ color: '#1877F2', borderColor: 'rgba(24,119,242,0.5)' }}
           >
-            <Facebook className="w-4 h-4" />
+            <Facebook className="w-4 h-4" color="#1877F2" />
           </a>
           <a
             href="https://www.linkedin.com/company/dsa-architects-interiors/?viewAsMember=true"
             target="_blank"
             rel="noreferrer"
-            className="w-10 h-10 rounded-full border border-zinc-800 flex items-center justify-center text-zinc-400 hover:text-blue-500 hover:border-blue-500 transition-all duration-300"
+            className="w-10 h-10 rounded-full border flex items-center justify-center transition-all duration-300 hover:scale-110"
+            style={{ color: '#0A66C2', borderColor: 'rgba(10,102,194,0.5)' }}
           >
-            <Linkedin className="w-4 h-4" />
+            <Linkedin className="w-4 h-4" color="#0A66C2" />
           </a>
         </div>
 

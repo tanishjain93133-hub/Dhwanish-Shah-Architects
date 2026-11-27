@@ -36,33 +36,36 @@ export const Footer: React.FC = () => {
                 href="https://www.instagram.com/dhwanish_shah_architects/" 
                 target="_blank" 
                 rel="noopener noreferrer" 
-                className="footer-social-icon p-3 transition-all duration-300 transform hover:scale-110 active:scale-95"
+                className="p-3 transition-all duration-300 transform hover:scale-110 active:scale-95 inline-flex items-center justify-center rounded-full border"
+                style={{ color: '#E1306C', borderColor: 'rgba(225,48,108,0.5)' }}
                 title="Instagram"
               >
                 <motion.div whileHover={{ scale: 1.05 }}>
-                  <Instagram size={20} />
+                  <Instagram size={20} color="#E1306C" />
                 </motion.div>
               </a>
               <a 
                 href="https://www.facebook.com/dsa.architects.and.interiors" 
                 target="_blank" 
                 rel="noopener noreferrer" 
-                className="footer-social-icon p-3 transition-all duration-300 transform hover:scale-110 active:scale-95"
+                className="p-3 transition-all duration-300 transform hover:scale-110 active:scale-95 inline-flex items-center justify-center rounded-full border"
+                style={{ color: '#1877F2', borderColor: 'rgba(24,119,242,0.5)' }}
                 title="Facebook"
               >
                 <motion.div whileHover={{ scale: 1.05 }}>
-                  <Facebook size={20} />
+                  <Facebook size={20} color="#1877F2" />
                 </motion.div>
               </a>
               <a 
                 href="https://www.linkedin.com/company/dsa-architects-interiors/?viewAsMember=true" 
                 target="_blank" 
                 rel="noopener noreferrer" 
-                className="footer-social-icon p-3 transition-all duration-300 transform hover:scale-110 active:scale-95"
+                className="p-3 transition-all duration-300 transform hover:scale-110 active:scale-95 inline-flex items-center justify-center rounded-full border"
+                style={{ color: '#0A66C2', borderColor: 'rgba(10,102,194,0.5)' }}
                 title="LinkedIn"
               >
                 <motion.div whileHover={{ scale: 1.05 }}>
-                  <Linkedin size={20} />
+                  <Linkedin size={20} color="#0A66C2" />
                 </motion.div>
               </a>
             </div>
