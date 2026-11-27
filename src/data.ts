@@ -649,7 +649,7 @@ export const PROJECTS_IMAGES: ProjectImageItem[] = [
   },
   {
     id: "comm-dsa-07",
-    src: "/images/10bqHIbfF1VJqrGk1I_iC9AyLh_aKscph.jpg",
+    src: "/images/shlip-aaron-cover.jpg",
     alt: "Shlip Aaron",
     category: "Commercial",
     description: "Shlip Aaron is a premium commercial office space featuring state-of-the-art office interiors, modern materials, sophisticated lighting designs, and highly functional workspace planning.",
