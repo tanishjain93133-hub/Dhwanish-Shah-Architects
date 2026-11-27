@@ -281,7 +281,7 @@ export const PROJECTS_IMAGES: ProjectImageItem[] = [
   },
   {
     id: "comm-dsa-01",
-    src: "/images/1yNArVeNijD0ZdMs_b6gVzA4cDGZQrNDa.jpg",
+    src: "/images/achira-cover.jpg",
     alt: "Achira Diamond & Fashion",
     category: "Commercial",
     description: "Achira Diamond & Fashion is a premium boutique commercial project designed with a focus on sophisticated interiors, efficient layout, and modern lighting to create a professional business environment.",
