@@ -68,7 +68,7 @@ export const PROJECTS_IMAGES: ProjectImageItem[] = [
   },
   {
     id: "comm-dsa-04",
-    src: "/images/1JHPhEFvokVoMViai2JRY2C97I_wcZ5Ap.jpg",
+    src: "/images/aa-wealth-cover.jpg",
     alt: "A & A Wealth",
     category: "Commercial",
     description: "A & A Wealth is a modern commercial office space designed to create a professional yet comfortable working environment. The project features elegant interiors, premium materials, warm lighting, and smart space planning that together give the office a sophisticated and welcoming feel.",
