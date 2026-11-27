@@ -312,7 +312,7 @@ export const PROJECTS_IMAGES: ProjectImageItem[] = [
   },
   {
     id: "res-dsa-04",
-    src: "/images/1ATpVoCZUuKvgssfy4TcClIPCA6v8K3yz.jpg",
+    src: "/images/js-house-cover.jpg",
     alt: "JS House",
     category: "Residential",
     description: "JS House is a modern residential interior designed with warm textures, elegant furniture, and a clean contemporary layout to create a comfortable and inviting living experience.",
