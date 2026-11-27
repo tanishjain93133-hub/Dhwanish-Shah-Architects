@@ -613,7 +613,7 @@ export const PROJECTS_IMAGES: ProjectImageItem[] = [
   },
   {
     id: "res-dsa-09",
-    src: "/images/1FpP771cL8vy2eMZZwTwtBGFve-Ip_sGU.jpg",
+    src: "/images/shela-house-cover.jpg",
     alt: "Shela House",
     category: "Residential",
     description: "Shela House is a modern residential interior designed with clean lines, warm lighting, and elegant finishes that create a calm and welcoming living experience.",
