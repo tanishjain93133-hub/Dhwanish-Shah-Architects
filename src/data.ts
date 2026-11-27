@@ -534,7 +534,7 @@ export const PROJECTS_IMAGES: ProjectImageItem[] = [
   },
   {
     id: "res-dsa-07",
-    src: "/images/1L7tYlf_OOkys-2kNAs6c6BDGdyxthjgS.jpg",
+    src: "/images/cp-house-cover.jpg",
     alt: "CP House",
     category: "Residential",
     description: "CP House home interior combines simplicity and elegance through minimal design, soft color tones, and smart space planning for a modern everyday lifestyle.",
