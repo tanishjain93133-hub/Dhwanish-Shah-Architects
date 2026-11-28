@@ -27,7 +27,7 @@ export const AboutPage: React.FC = () => {
 
   const teamItems = [
     {
-      image: "/images/drive_111OTmw-5OnABcNOMgnx4ko3C1cndGuPc.jpg",
+      image: "/images/tanish-jain.jpg",
       title: "Tanish Jain",
       subtitle: "Social media manager & website developer",
       handle: "@tanishjain",
