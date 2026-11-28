@@ -64,7 +64,7 @@ export const PROJECTS_IMAGES: ProjectImageItem[] = [
   },
   {
     id: "res-dsa-11",
-    src: "/images/the-grand-bungalow-cover.jpg",
+    src: "/images/grand-bungalow-cover-new.jpg",
     alt: "The Grand Bungalow",
     category: "Residential",
     description: "The Grand Bungalow is a luxury residential estate featuring custom sage green wall paneling, elegant wood wainscoting, bespoke wardrobes, handcrafted mandir niches, and serene modern spaces.",
@@ -281,7 +281,7 @@ export const PROJECTS_IMAGES: ProjectImageItem[] = [
   },
   {
     id: "comm-dsa-01",
-    src: "/images/achira-cover.jpg",
+    src: "/images/achira-cover-new.jpg",
     alt: "Achira Diamond & Fashion",
     category: "Commercial",
     description: "Achira Diamond & Fashion is a premium boutique commercial project designed with a focus on sophisticated interiors, efficient layout, and modern lighting to create a professional business environment.",

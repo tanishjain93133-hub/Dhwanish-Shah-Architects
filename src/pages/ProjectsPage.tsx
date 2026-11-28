@@ -336,7 +336,7 @@ export const ProjectsPage: React.FC = () => {
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
             {[
-              { name: 'All', img: '/images/drive_151kmI4LQypjKjzhQatTQCO-aAXyGuBhE.jpg' },
+              { name: 'All', img: '/images/all-section-hero.jpg' },
               { name: 'Residential', img: '/images/drive_1zaZHAGa2m57NF8IZXKgQfkCN6--SVy3I.jpg' },
               { name: 'Commercial', img: '/images/drive_1lT_rM9G9pB9t4vHywDCfQy7h5OHwJM41.jpg' },
               { name: 'Dome Gallery', img: '/images/drive_1XibxVzxzjgvmI85XDUywtUpJTUus7bzM.jpg' }
