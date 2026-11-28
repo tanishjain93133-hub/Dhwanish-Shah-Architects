@@ -43,10 +43,10 @@ export const AboutPage: React.FC = () => {
       gradient: "linear-gradient(180deg, rgba(0, 243, 255, 0.05), #ffffff)",
     },
     {
-      image: "/images/drive_1m5u6VbAhfgU-G97qKkeqMo_7Sspdvx1z.jpg",
-      title: "Ronak Shah",
+      image: "/images/dinesh-gajjar.jpg",
+      title: "Dinesh Gajjar",
       subtitle: "Site supervisor",
-      handle: "@ronakshah",
+      handle: "@dineshgajjar",
       borderColor: "#FF00E5",
       gradient: "linear-gradient(180deg, rgba(255, 0, 229, 0.05), #ffffff)",
     }
