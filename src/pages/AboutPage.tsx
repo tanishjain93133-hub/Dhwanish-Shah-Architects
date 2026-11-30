@@ -35,7 +35,7 @@ export const AboutPage: React.FC = () => {
       gradient: "linear-gradient(180deg, rgba(112, 0, 255, 0.05), #ffffff)",
     },
     {
-      image: "/images/drive_10nFCmvCeEitMYkquFOZlifiAI7sbZdrh.jpg",
+      image: "/images/dhruv-solanki.jpg",
       title: "Dhruv Solanki",
       subtitle: "Draftsman",
       handle: "@dhruvsolanki",
