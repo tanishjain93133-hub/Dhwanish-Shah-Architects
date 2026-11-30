@@ -673,6 +673,27 @@ export const PROJECTS_IMAGES: ProjectImageItem[] = [
       architect: "DSA Scandinavian Studio",
       materials: ["Acoustic Timber Micro-slats", "Zero-grade Recycled Steel", "Nordic White Ash"]
     }
+  },
+  {
+    id: "comm-dsa-08",
+    src: "/images/modern-workspace-1.jpg",
+    alt: "The Modern Workspace",
+    category: "Commercial",
+    description: "The Modern Workspace is a sleek and functional commercial interior featuring clean wood-panel finishes, integrated storage walls, and a refined conference setup designed to inspire productivity and professionalism.",
+    gallery: [
+      "/images/modern-workspace-1.jpg",
+      "/images/modern-workspace-2.jpg",
+      "/images/modern-workspace-3.jpg",
+      "/images/modern-workspace-4.jpg",
+      "/images/modern-workspace-5.jpg"
+    ],
+    specs: {
+      location: "Ahmedabad, India",
+      area: "2,800 SQ. FT.",
+      year: "2025",
+      architect: "Ar. Dhwanish Shah",
+      materials: ["Wood Panel Cladding", "High-Gloss Lacquered Cabinets", "Fluted Ceiling Batten", "Corian Desk Surface"]
+    }
   }
 ];
 
@@ -683,5 +704,26 @@ export const TESTIMONIALS_DATA = [
     author: "Elena Rostov",
     role: "Collector & Devotee",
     project: "iFlair Commercial Client"
+  },
+  {
+    id: "comm-dsa-08",
+    src: "/images/modern-workspace-1.jpg",
+    alt: "The Modern Workspace",
+    category: "Commercial",
+    description: "The Modern Workspace is a sleek and functional commercial interior featuring clean wood-panel finishes, integrated storage walls, and a refined conference setup designed to inspire productivity and professionalism.",
+    gallery: [
+      "/images/modern-workspace-1.jpg",
+      "/images/modern-workspace-2.jpg",
+      "/images/modern-workspace-3.jpg",
+      "/images/modern-workspace-4.jpg",
+      "/images/modern-workspace-5.jpg"
+    ],
+    specs: {
+      location: "Ahmedabad, India",
+      area: "2,800 SQ. FT.",
+      year: "2025",
+      architect: "Ar. Dhwanish Shah",
+      materials: ["Wood Panel Cladding", "High-Gloss Lacquered Cabinets", "Fluted Ceiling Batten", "Corian Desk Surface"]
+    }
   }
 ];
