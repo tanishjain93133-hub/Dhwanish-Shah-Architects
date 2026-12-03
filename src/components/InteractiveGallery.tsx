@@ -85,43 +85,26 @@ export const InteractiveGallery: React.FC<InteractiveGalleryProps> = ({ images, 
   };
 
   return (
-    <div className="w-full flex flex-col gap-4">
-      {/* 3x3 Square Grid Layout like Instagram postings */}
-      <div className="grid grid-cols-3 gap-2 sm:gap-3 bg-zinc-50 p-2 rounded-xl border border-zinc-200">
-        {videoUrl && (
+    <div className="w-full flex flex-col gap-6">
+      {/* Centered Video Link Button above the grid */}
+      {videoUrl && (
+        <div className="w-full flex justify-center">
           <a
             href={videoUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="aspect-square relative group rounded-lg overflow-hidden bg-zinc-900 border border-zinc-200 hover:border-red-500/70 cursor-pointer shadow-md transform transition-all duration-300 hover:scale-[1.02] block"
+            className="inline-flex items-center gap-3 px-6 py-3 rounded-full bg-red-600 hover:bg-red-500 text-white shadow-lg hover:shadow-xl hover:scale-[1.03] active:scale-95 transition-all duration-300 text-xs sm:text-sm font-mono font-bold tracking-[0.2em] uppercase"
             title={`Watch ${alt} full video on YouTube`}
           >
-            {/* Video badge */}
-            <div className="absolute top-2 left-2 z-20 px-2 h-5 sm:h-6 rounded-md bg-red-600 text-white flex items-center gap-1 text-[9px] sm:text-[10px] font-mono font-bold tracking-wider uppercase select-none shadow-sm">
-              <Play className="w-2.5 h-2.5 fill-white" />
-              <span>VIDEO</span>
-            </div>
-
-            <SafeImage
-              src={coverImage || enrichedImages[0]}
-              alt={`${alt} full video`}
-              objectFit="cover"
-              className="w-full h-full opacity-80 group-hover:scale-105 transition-transform duration-500"
-              loading="eager"
-            />
-
-            {/* Play button overlay */}
-            <div className="absolute inset-0 bg-black/45 group-hover:bg-black/60 transition-all duration-300 flex flex-col items-center justify-center gap-2 sm:gap-3 p-2 text-center">
-              <div className="w-10 h-10 sm:w-14 sm:h-14 rounded-full bg-red-600 group-hover:bg-red-500 flex items-center justify-center shadow-xl group-hover:scale-110 transition-all duration-300">
-                <Play className="w-4 h-4 sm:w-6 sm:h-6 text-white fill-white ml-0.5" />
-              </div>
-              <div className="flex items-center gap-1 text-[9px] sm:text-[11px] font-mono font-bold text-white uppercase tracking-[0.18em]">
-                <span>WATCH FULL VIDEO</span>
-                <ExternalLink className="w-3 h-3 hidden sm:inline" />
-              </div>
-            </div>
+            <Play className="w-4 h-4 fill-white" />
+            <span>WATCH FULL VIDEO</span>
+            <ExternalLink className="w-4 h-4" />
           </a>
-        )}
+        </div>
+      )}
+
+      {/* 3x3 Square Grid Layout like Instagram postings */}
+      <div className="grid grid-cols-3 gap-2 sm:gap-3 bg-zinc-50 p-2 rounded-xl border border-zinc-200">
         {enrichedImages.map((img, idx) => (
           <div
             key={idx}
