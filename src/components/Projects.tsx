@@ -31,7 +31,7 @@ export const Projects: React.FC = () => {
             <div className="flex flex-col items-center">
               <div className="text-6xl md:text-8xl font-bold mb-4 tracking-tighter flex items-baseline justify-center">
                 <CountUp 
-                  to={50} 
+                  to={60} 
                   duration={3} 
                   decimals={0} 
                   className="stat-num"
