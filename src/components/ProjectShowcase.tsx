@@ -435,6 +435,8 @@ export default function ProjectShowcase({ lightMode }: ProjectShowcaseProps) {
                   <InteractiveGallery
                     images={selectedProject.gallery || [selectedProject.src]}
                     alt={selectedProject.alt}
+                    videoUrl={selectedProject.videoUrl}
+                    coverImage={selectedProject.src}
                   />
                 </div>
               </div>

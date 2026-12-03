@@ -4,6 +4,7 @@ export interface ProjectImageItem {
   alt: string;
   category: "Residential" | "Commercial";
   description: string;
+  videoUrl?: string;
   gallery?: string[];
   specs: {
     location: string;
@@ -221,6 +222,7 @@ export const PROJECTS_IMAGES: ProjectImageItem[] = [
     alt: "A & A Wealth",
     category: "Commercial",
     description: "A & A Wealth is a modern commercial office space designed to create a professional yet comfortable working environment. The project features elegant interiors, premium materials, warm lighting, and smart space planning that together give the office a sophisticated and welcoming feel.",
+    videoUrl: "https://youtube.com/shorts/COOhGhcb-Sk?feature=share",
     gallery: [
       "/images/1HitK9MepXCJqmoMaisI3_pUTzvYJZA00.jpg",
       "/images/aa-wealth-custom-5.jpg",
