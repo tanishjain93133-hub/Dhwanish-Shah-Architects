@@ -6,7 +6,7 @@ import DomeGallery from "./DomeGallery";
 import { InteractiveGallery } from "./InteractiveGallery";
 import { Footer } from "./Footer";
 import { cn } from "../lib/utils";
-import { X, Sparkles, Compass, Award, ExternalLink, SlidersHorizontal, Layers, LayoutGrid } from "lucide-react";
+import { X, Sparkles, Compass, Award, ExternalLink, SlidersHorizontal, Layers, LayoutGrid, Play } from "lucide-react";
 
 interface ProjectShowcaseProps {
   lightMode: "day" | "evening";
@@ -381,6 +381,19 @@ export default function ProjectShowcase({ lightMode }: ProjectShowcaseProps) {
                       <p className="text-zinc-800 text-sm sm:text-base leading-relaxed tracking-wide font-normal max-w-xl">
                         {project.description}
                       </p>
+
+                      <a
+                        href={project.videoUrl || "https://www.youtube.com/results?search_query=Dhwanish+Shah+Architects"}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        onClick={(e) => e.stopPropagation()}
+                        className="inline-flex items-center gap-2.5 px-5 py-2.5 rounded-full bg-red-600 hover:bg-red-500 text-white shadow-md hover:shadow-lg hover:scale-[1.03] active:scale-95 transition-all duration-300 text-xs font-mono font-bold tracking-[0.18em] uppercase"
+                        title={`Watch ${project.alt} full video on YouTube`}
+                      >
+                        <Play className="w-3.5 h-3.5 fill-white" />
+                        <span>WATCH FULL VIDEO</span>
+                        <ExternalLink className="w-3.5 h-3.5" />
+                      </a>
                     </div>
                   </motion.div>
                 );
