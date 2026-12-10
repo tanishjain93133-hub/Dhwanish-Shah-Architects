@@ -84,24 +84,24 @@ export const InteractiveGallery: React.FC<InteractiveGalleryProps> = ({ images, 
     setIsZoomed((prev) => !prev);
   };
 
+  const targetVideoUrl = videoUrl || "https://www.youtube.com/results?search_query=Dhwanish+Shah+Architects";
+
   return (
     <div className="w-full flex flex-col gap-6">
       {/* Centered Video Link Button above the grid */}
-      {videoUrl && (
-        <div className="w-full flex justify-center">
-          <a
-            href={videoUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-3 px-6 py-3 rounded-full bg-red-600 hover:bg-red-500 text-white shadow-lg hover:shadow-xl hover:scale-[1.03] active:scale-95 transition-all duration-300 text-xs sm:text-sm font-mono font-bold tracking-[0.2em] uppercase"
-            title={`Watch ${alt} full video on YouTube`}
-          >
-            <Play className="w-4 h-4 fill-white" />
-            <span>WATCH FULL VIDEO</span>
-            <ExternalLink className="w-4 h-4" />
-          </a>
-        </div>
-      )}
+      <div className="w-full flex justify-center">
+        <a
+          href={targetVideoUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-flex items-center gap-3 px-6 py-3 rounded-full bg-red-600 hover:bg-red-500 text-white shadow-lg hover:shadow-xl hover:scale-[1.03] active:scale-95 transition-all duration-300 text-xs sm:text-sm font-mono font-bold tracking-[0.2em] uppercase"
+          title={`Watch ${alt} full video on YouTube`}
+        >
+          <Play className="w-4 h-4 fill-white" />
+          <span>WATCH FULL VIDEO</span>
+          <ExternalLink className="w-4 h-4" />
+        </a>
+      </div>
 
       {/* 3x3 Square Grid Layout like Instagram postings */}
       <div className="grid grid-cols-3 gap-2 sm:gap-3 bg-zinc-50 p-2 rounded-xl border border-zinc-200">
