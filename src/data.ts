@@ -121,6 +121,7 @@ export const PROJECTS_IMAGES: ProjectImageItem[] = [
     alt: "Serene Sanctuary",
     category: "Residential",
     description: "Serene Sanctuary is an elegant luxury residential interior showcasing magnificent spatial design, sophisticated bespoke fittings, warm lighting, and a modern minimal layout that provides the ultimate cozy and premium comfort.",
+    videoUrl: "https://youtube.com/shorts/-UNB-j7nde4?si=5_pGbQOWgdlerHvB",
     gallery: [
       "/images/serene-sanctuary-custom-11.jpg",
       "/images/serene-sanctuary-custom-7.jpg",
@@ -224,7 +225,7 @@ export const PROJECTS_IMAGES: ProjectImageItem[] = [
     alt: "A & A Wealth",
     category: "Commercial",
     description: "A & A Wealth is a modern commercial office space designed to create a professional yet comfortable working environment. The project features elegant interiors, premium materials, warm lighting, and smart space planning that together give the office a sophisticated and welcoming feel.",
-    videoUrl: "https://youtube.com/shorts/COOhGhcb-Sk?feature=share",
+    videoUrl: "https://youtube.com/shorts/HutW3JdotFc?si=dc2i7UrNG6eNsC_3",
     gallery: [
       "/images/1HitK9MepXCJqmoMaisI3_pUTzvYJZA00.jpg",
       "/images/aa-wealth-custom-5.jpg",
@@ -547,6 +548,7 @@ export const PROJECTS_IMAGES: ProjectImageItem[] = [
     alt: "CP House",
     category: "Residential",
     description: "CP House home interior combines simplicity and elegance through minimal design, soft color tones, and smart space planning for a modern everyday lifestyle.",
+    videoUrl: "https://youtube.com/shorts/HutW3JdotFc?si=dc2i7UrNG6eNsC_3",
     gallery: [
       "/images/cp-house-custom-20.jpg",
       "/images/cp-house-custom-18.jpg",
@@ -662,6 +664,7 @@ export const PROJECTS_IMAGES: ProjectImageItem[] = [
     alt: "Shlip Aaron",
     category: "Commercial",
     description: "Shlip Aaron is a premium commercial office space featuring state-of-the-art office interiors, modern materials, sophisticated lighting designs, and highly functional workspace planning.",
+    videoUrl: "https://youtube.com/shorts/KyjN3_ymgsM?si=B2-WpQ_MtpPGw6Ca",
     gallery: [
       "/images/10bqHIbfF1VJqrGk1I_iC9AyLh_aKscph.jpg",
       "/images/1W3WQQZozxeLqmqfLGkhsrE2YFcShJycD.jpg",
