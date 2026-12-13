@@ -69,6 +69,7 @@ export const PROJECTS_IMAGES: ProjectImageItem[] = [
     alt: "The Grand Bungalow",
     category: "Residential",
     description: "The Grand Bungalow is a luxury residential estate featuring custom sage green wall paneling, elegant wood wainscoting, bespoke wardrobes, handcrafted mandir niches, and serene modern spaces.",
+    videoUrl: "https://youtube.com/shorts/RAJpn9WRnmM?si=y8B2pwak9uHvfC1w",
     gallery: [
       "/images/the-grand-bungalow-34.jpg",
       "/images/the-grand-bungalow-21.jpg",
@@ -164,6 +165,7 @@ export const PROJECTS_IMAGES: ProjectImageItem[] = [
     alt: "The White House",
     category: "Residential",
     description: "The White House is a modern architectural masterpiece featuring clean lines, minimal aesthetics, and functional design tailored for luxury living.",
+    videoUrl: "https://youtube.com/shorts/QDBEgGKOfzA?si=WUNBBM4t3Q4UHrdQ",
     gallery: [
       "/images/1XibxVzxzjgvmI85XDUywtUpJTUus7bzM.jpg",
       "/images/white-house-custom-12.jpg",
@@ -318,6 +320,7 @@ export const PROJECTS_IMAGES: ProjectImageItem[] = [
     alt: "JS House",
     category: "Residential",
     description: "JS House is a modern residential interior designed with warm textures, elegant furniture, and a clean contemporary layout to create a comfortable and inviting living experience.",
+    videoUrl: "https://youtube.com/shorts/PGpaUvGf3-c?si=7_ZtOftBtSJAUalB",
     gallery: [
       "/images/js-house-custom-4.jpg",
       "/images/js-house-custom-20.jpg",
@@ -392,6 +395,7 @@ export const PROJECTS_IMAGES: ProjectImageItem[] = [
     alt: "DHS House",
     category: "Residential",
     description: "DHS House is a modern residential interior designed with clean lines, premium materials, and warm lighting to create a sophisticated and welcoming home environment.",
+    videoUrl: "https://youtube.com/shorts/e8DVihVx-8M?si=WFzETh8p3ICFBR1p",
     gallery: [
       "/images/dhs-house-custom-4.jpg",
       "/images/dhs-house-custom-11.jpg",
@@ -503,6 +507,7 @@ export const PROJECTS_IMAGES: ProjectImageItem[] = [
     alt: "Anchor House",
     category: "Residential",
     description: "Anchor House is a modern residential interior designed with warm tones, elegant wall detailing, and comfortable seating to create a calm and welcoming living space.",
+    videoUrl: "https://youtube.com/shorts/LUARRdbgaqA?si=xQp_JchoToG2QPwc",
     gallery: [
       "/images/anchor-house-custom-4.jpg",
       "/images/anchor-house-custom-22.jpg",
