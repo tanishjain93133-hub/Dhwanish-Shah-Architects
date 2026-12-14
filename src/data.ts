@@ -22,6 +22,7 @@ export const PROJECTS_IMAGES: ProjectImageItem[] = [
     alt: "The Art of Living",
     category: "Residential",
     description: "The Art of Living is a vibrant and thoughtfully designed residential interior featuring a playful tropical-themed kids' room with a custom bunk bed, warm wood accents, and a serene master bedroom with natural light and built-in storage.",
+    videoUrl: "https://youtube.com/shorts/s9hTEgO9ZIE?si=llgUKRRt8g0s2u8M",
     gallery: [
       "/images/art-of-living-custom-26.jpg",
       "/images/art-of-living-custom-24.jpg",
@@ -225,7 +226,7 @@ export const PROJECTS_IMAGES: ProjectImageItem[] = [
     alt: "A & A Wealth",
     category: "Commercial",
     description: "A & A Wealth is a modern commercial office space designed to create a professional yet comfortable working environment. The project features elegant interiors, premium materials, warm lighting, and smart space planning that together give the office a sophisticated and welcoming feel.",
-    videoUrl: "https://youtube.com/shorts/HutW3JdotFc?si=dc2i7UrNG6eNsC_3",
+    videoUrl: "https://youtube.com/shorts/COOhGhcb-Sk",
     gallery: [
       "/images/1HitK9MepXCJqmoMaisI3_pUTzvYJZA00.jpg",
       "/images/aa-wealth-custom-5.jpg",
@@ -690,6 +691,7 @@ export const PROJECTS_IMAGES: ProjectImageItem[] = [
     alt: "The Modern Workspace",
     category: "Commercial",
     description: "The Modern Workspace is a sleek and functional commercial interior featuring clean wood-panel finishes, integrated storage walls, and a refined conference setup designed to inspire productivity and professionalism.",
+    videoUrl: "https://youtube.com/shorts/4qPUW-nsuJ0",
     gallery: [
       "/images/modern-workspace-1.jpg",
       "/images/modern-workspace-2.jpg",
@@ -721,6 +723,7 @@ export const TESTIMONIALS_DATA = [
     alt: "The Modern Workspace",
     category: "Commercial",
     description: "The Modern Workspace is a sleek and functional commercial interior featuring clean wood-panel finishes, integrated storage walls, and a refined conference setup designed to inspire productivity and professionalism.",
+    videoUrl: "https://youtube.com/shorts/4qPUW-nsuJ0",
     gallery: [
       "/images/modern-workspace-1.jpg",
       "/images/modern-workspace-2.jpg",
