@@ -368,6 +368,27 @@ export const PROJECTS_IMAGES: ProjectImageItem[] = [
     }
   },
   {
+    id: "comm-dsa-09",
+    src: "/images/bold-balanced-office-1.jpg",
+    alt: "Bold & Balanced Office",
+    category: "Commercial",
+    description: "Bold & Balanced Office is a vibrant contemporary commercial workspace featuring curved terracotta tile walls, bold blue accents, bespoke curved workstations, and panoramic riverfront views.",
+    gallery: [
+      "/images/bold-balanced-office-1.jpg",
+      "/images/bold-balanced-office-2.jpg",
+      "/images/bold-balanced-office-3.jpg",
+      "/images/bold-balanced-office-4.jpg",
+      "/images/bold-balanced-office-5.jpg"
+    ],
+    specs: {
+      location: "Ahmedabad, India",
+      area: "1,800 SQ. FT.",
+      year: "2025",
+      architect: "Ar. Dhwanish Shah",
+      materials: ["Terracotta Brick Cladding", "Cobalt Blue Fluted Door", "Dark Walnut Desk", "Linear Suspended Lighting"]
+    }
+  },
+  {
     id: "comm-dsa-02",
     src: "/images/1_BEEwFeRswSl-qmhg6cGM3CSVZBNxitc.jpg",
     alt: "JD Office",
