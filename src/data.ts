@@ -373,6 +373,7 @@ export const PROJECTS_IMAGES: ProjectImageItem[] = [
     alt: "Bold & Balanced Office",
     category: "Commercial",
     description: "Bold & Balanced Office is a vibrant contemporary commercial workspace featuring curved terracotta tile walls, bold blue accents, bespoke curved workstations, and panoramic riverfront views.",
+    videoUrl: "https://youtube.com/shorts/NAfPCCJrlNc?si=kynTco5up5J55G5A",
     gallery: [
       "/images/bold-balanced-office-14.jpg",
       "/images/bold-balanced-office-15.jpg",
