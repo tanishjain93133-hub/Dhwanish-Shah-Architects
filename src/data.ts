@@ -378,7 +378,12 @@ export const PROJECTS_IMAGES: ProjectImageItem[] = [
       "/images/bold-balanced-office-2.jpg",
       "/images/bold-balanced-office-3.jpg",
       "/images/bold-balanced-office-4.jpg",
-      "/images/bold-balanced-office-5.jpg"
+      "/images/bold-balanced-office-5.jpg",
+      "/images/bold-balanced-office-6.jpg",
+      "/images/bold-balanced-office-7.jpg",
+      "/images/bold-balanced-office-8.jpg",
+      "/images/bold-balanced-office-9.jpg",
+      "/images/bold-balanced-office-10.jpg"
     ],
     specs: {
       location: "Ahmedabad, India",
