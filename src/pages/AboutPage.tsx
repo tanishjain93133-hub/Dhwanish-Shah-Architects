@@ -49,6 +49,14 @@ export const AboutPage: React.FC = () => {
       handle: "@dineshgajjar",
       borderColor: "#FF00E5",
       gradient: "linear-gradient(180deg, rgba(255, 0, 229, 0.05), #ffffff)",
+    },
+    {
+      image: "/images/saiyam-shah.jpg",
+      title: "Saiyam Shah",
+      subtitle: "Sales Executive",
+      handle: "@saiyamshah",
+      borderColor: "#10B981",
+      gradient: "linear-gradient(180deg, rgba(16, 185, 129, 0.05), #ffffff)",
     }
   ];
 
@@ -222,8 +230,8 @@ export const AboutPage: React.FC = () => {
                   radius={400}
                   damping={0.4}
                   fadeOut={0.6}
-                  columns={3}
-                  rows={1}
+                  columns={4}
+                  rows={2}
                   ease="power3.out"
                   className="team-chroma-grid"
                 />
