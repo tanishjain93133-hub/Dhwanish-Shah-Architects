@@ -12,17 +12,17 @@ const getHeroImages = (): string[] => {
     // Fallback if glob import is unavailable
   }
   return [
-    '/hero-images/slide-1.webp',
+    '/hero-images/slide-1.jpg',
     '/hero-images/slide-2.webp',
-    '/hero-images/slide-3.jpg',
+    '/hero-images/slide-3.webp',
     '/hero-images/slide-4.jpg',
     '/hero-images/slide-5.jpg',
     '/hero-images/slide-6.jpg',
     '/hero-images/slide-7.jpg',
-    '/hero-images/slide-8.webp',
+    '/hero-images/slide-8.jpg',
     '/hero-images/slide-9.webp',
     '/hero-images/slide-10.webp',
-    '/hero-images/slide-11.jpg',
+    '/hero-images/slide-11.webp',
     '/hero-images/slide-12.jpg',
     '/hero-images/slide-13.jpg',
     '/hero-images/slide-14.webp'
