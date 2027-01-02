@@ -16,7 +16,12 @@ const getHeroImages = (): string[] => {
     '/hero-images/slide-2.webp',
     '/hero-images/slide-3.jpg',
     '/hero-images/slide-4.jpg',
-    '/hero-images/slide-5.jpg'
+    '/hero-images/slide-5.jpg',
+    '/hero-images/slide-6.jpg',
+    '/hero-images/slide-7.webp',
+    '/hero-images/slide-8.webp',
+    '/hero-images/slide-9.webp',
+    '/hero-images/slide-10.jpg'
   ];
 };
 
