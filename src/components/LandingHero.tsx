@@ -23,7 +23,9 @@ const getHeroImages = (): string[] => {
     '/hero-images/slide-9.webp',
     '/hero-images/slide-10.jpg',
     '/hero-images/slide-11.jpg',
-    '/hero-images/slide-12.webp'
+    '/hero-images/slide-12.webp',
+    '/hero-images/slide-13.jpg',
+    '/hero-images/slide-14.jpg'
   ];
 };
 
