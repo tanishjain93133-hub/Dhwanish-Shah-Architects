@@ -81,7 +81,7 @@ export const Hero: React.FC = () => {
             key={src} 
             src={src} 
             alt="" 
-            loading={i === 0 ? "eager" : "lazy"} 
+            loading="eager" 
             decoding={i === 0 ? "sync" : "async"}
           />
         ))}
@@ -89,7 +89,7 @@ export const Hero: React.FC = () => {
 
       {/* Fullscreen HD Image Slider with 1000ms Fade & Crisp Native Resolution Rendering */}
       <div className="absolute inset-0 w-full h-full z-0 overflow-hidden">
-        <AnimatePresence mode="popLayout">
+        <AnimatePresence mode="sync">
           <motion.img
             key={currentSlideSrc}
             src={currentSlideSrc}
@@ -98,7 +98,7 @@ export const Hero: React.FC = () => {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 1, ease: 'easeInOut' }}
-            loading={currentIndex === 0 ? "eager" : "lazy"}
+            loading="eager"
             decoding={currentIndex === 0 ? "sync" : "async"}
             onError={() => handleImageError(currentSlideSrc)}
             style={{ 
